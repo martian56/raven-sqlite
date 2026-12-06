@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0 - 2026-12-06
+
+- Built and tested with Raven 3.9.0; requires Raven 3.9.0 or newer.
+
 ## 0.3.0 - 2026-11-21
 
 - Ported to Raven 3 syntax; requires Raven 3.0.1 or newer.
