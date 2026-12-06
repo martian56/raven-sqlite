@@ -11,10 +11,10 @@ Raven's FFI already requires.
 
 ```toml
 [dependencies]
-"github.com/martian56/raven-sqlite" = "v0.3.0"
+"github.com/martian56/raven-sqlite" = "v0.4.0"
 ```
 
-Needs Raven 3.0.0 or newer.
+Needs Raven 3.9.0 or newer.
 
 ## Usage
 
