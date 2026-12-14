@@ -81,7 +81,7 @@ fun hex_nibble(byte: int) -> int {
 fun decode_hex(value: str) -> str {
     var out = ""
     var i = 0
-    while i < value.length() {
+    while i < value.byte_len() {
         let high = hex_nibble(__str_byte_at(value, i))
         let low = hex_nibble(__str_byte_at(value, i + 1))
         out = out.concat(__str_from_byte(high * 16 + low))
@@ -228,7 +228,7 @@ impl Stmt {
 
     fun try_bind_text(self, idx: int, value: str) -> Result[Stmt, str] {
         let c = to_cstr(value)
-        let rc = rsq_bind_text_len(self.handle, idx, c, value.length())
+        let rc = rsq_bind_text_len(self.handle, idx, c, value.byte_len())
         free_cstr(c)
         return self.bind_result(rc)
     }
@@ -236,7 +236,7 @@ impl Stmt {
     // Bind a string to the 1-based parameter `idx`. Returns self for chaining.
     fun bind_text(self, idx: int, value: str) -> Stmt {
         let c = to_cstr(value)
-        let _ = rsq_bind_text_len(self.handle, idx, c, value.length())
+        let _ = rsq_bind_text_len(self.handle, idx, c, value.byte_len())
         free_cstr(c)
         return self
     }
