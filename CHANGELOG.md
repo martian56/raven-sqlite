@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.0 - 2026-12-14
+
+- Built and tested with Raven 3.11.0; requires Raven 3.11.0 or newer.
+- Text parameters pass their UTF-8 byte length to SQLite, so non-ASCII text binds whole now that `length` counts characters.
+
 ## 0.4.0 - 2026-12-06
 
 - Built and tested with Raven 3.9.0; requires Raven 3.9.0 or newer.
