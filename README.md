@@ -11,7 +11,7 @@ Raven's FFI already requires.
 
 ```toml
 [dependencies]
-"github.com/martian56/raven-sqlite" = "v0.7.0"
+"github.com/martian56/raven-sqlite" = "v0.8.0"
 ```
 
 Needs Raven 3.11.0 or newer.
