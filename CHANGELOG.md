@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.0 - 2026-12-16
+
+- Built and tested with Raven 3.15.0. No code changes were needed.
+
 ## 0.8.0 - 2026-12-16
 
 - Built and tested with Raven 3.14.0. No code changes were needed: the driver binds and reads values through the SQLite C API and does no character classification or trimming.
